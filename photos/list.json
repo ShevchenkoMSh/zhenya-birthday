@@ -1,0 +1,146 @@
+[
+    {
+        "t":  "photos/t/01.jpg",
+        "f":  "photos/f/01.jpg",
+        "caption":  "Самый счастливый день",
+        "focus":  0.33
+    },
+    {
+        "t":  "photos/t/02.jpg",
+        "f":  "photos/f/02.jpg",
+        "caption":  "Самое большое сердце",
+        "focus":  0.3
+    },
+    {
+        "t":  "photos/t/03.jpg",
+        "f":  "photos/f/03.jpg",
+        "caption":  "Лёд, снег и мы",
+        "focus":  0.5
+    },
+    {
+        "t":  "photos/t/04.jpg",
+        "f":  "photos/f/04.jpg",
+        "caption":  "Выше гор",
+        "focus":  0.45
+    },
+    {
+        "t":  "photos/t/05.jpg",
+        "f":  "photos/f/05.jpg",
+        "caption":  "Зимняя сказка",
+        "focus":  0.45
+    },
+    {
+        "t":  "photos/t/06.jpg",
+        "f":  "photos/f/06.jpg",
+        "caption":  "Вместе в горах",
+        "focus":  0.5
+    },
+    {
+        "t":  "photos/t/07.jpg",
+        "f":  "photos/f/07.jpg",
+        "caption":  "Готовимся к футболу",
+        "focus":  0.5
+    },
+    {
+        "t":  "photos/t/08.jpg",
+        "f":  "photos/f/08.jpg",
+        "caption":  "Даже на расстоянии",
+        "focus":  0.62
+    },
+    {
+        "t":  "photos/t/09.jpg",
+        "f":  "photos/f/09.jpg",
+        "caption":  "Летняя красотка",
+        "focus":  0.4
+    },
+    {
+        "t":  "photos/t/10.jpg",
+        "f":  "photos/f/10.jpg",
+        "caption":  "Наши шалости",
+        "focus":  0.45
+    },
+    {
+        "t":  "photos/t/11.jpg",
+        "f":  "photos/f/11.jpg",
+        "caption":  "Ты и я",
+        "focus":  0.5
+    },
+    {
+        "t":  "photos/t/12.jpg",
+        "f":  "photos/f/12.jpg",
+        "caption":  "В тёплой компании",
+        "focus":  0.5
+    },
+    {
+        "t":  "photos/t/13.jpg",
+        "f":  "photos/f/13.jpg",
+        "caption":  "Солнце и горы",
+        "focus":  0.4
+    },
+    {
+        "t":  "photos/t/14.jpg",
+        "f":  "photos/f/14.jpg",
+        "caption":  "Кило счастья",
+        "focus":  0.45
+    },
+    {
+        "t":  "photos/t/15.jpg",
+        "f":  "photos/f/15.jpg",
+        "caption":  "Путешественница",
+        "focus":  0.42
+    },
+    {
+        "t":  "photos/t/16.jpg",
+        "f":  "photos/f/16.jpg",
+        "caption":  "Ммм, круассан",
+        "focus":  0.45
+    },
+    {
+        "t":  "photos/t/17.jpg",
+        "f":  "photos/f/17.jpg",
+        "caption":  "Горы и пузырьки",
+        "focus":  0.62
+    },
+    {
+        "t":  "photos/t/18.jpg",
+        "f":  "photos/f/18.jpg",
+        "caption":  "Просто красавица",
+        "focus":  0.35
+    },
+    {
+        "t":  "photos/t/19.jpg",
+        "f":  "photos/f/19.jpg",
+        "caption":  "Моя хозяюшка",
+        "focus":  0.5
+    },
+    {
+        "t":  "photos/t/20.jpg",
+        "f":  "photos/f/20.jpg",
+        "caption":  "Моя милашка",
+        "focus":  0.45
+    },
+    {
+        "t":  "photos/t/21.jpg",
+        "f":  "photos/f/21.jpg",
+        "caption":  "Лучшая компания",
+        "focus":  0.3
+    },
+    {
+        "t":  "photos/t/22.jpg",
+        "f":  "photos/f/22.jpg",
+        "caption":  "Пижамная вечеринка",
+        "focus":  0.4
+    },
+    {
+        "t":  "photos/t/23.jpg",
+        "f":  "photos/f/23.jpg",
+        "caption":  "Обнимашки с хаски",
+        "focus":  0.4
+    },
+    {
+        "t":  "photos/t/24.jpg",
+        "f":  "photos/f/24.jpg",
+        "caption":  "Слоны тоже тебя любят",
+        "focus":  0.35
+    }
+]
